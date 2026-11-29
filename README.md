@@ -13,9 +13,9 @@
 </p>
 
 <p align="center">
-  <a href="https://opportunity-kit-v2.vercel.app/">Live Demo</a> ·
-  <a href="https://github.com/awakenedarpit/OpportunityKit-v2/issues">Report a Bug</a> ·
-  <a href="https://github.com/awakenedarpit/OpportunityKit-v2/issues">Request a Feature</a>
+  <a href="https://intelkit.embarko.app/">Live Demo</a> ·
+  <a href="https://github.com/awakenedarpit/intelkit./issues">Report a Bug</a> ·
+  <a href="https://github.com/awakenedarpit/intelkit./issues">Request a Feature</a>
 </p>
 
 ---
